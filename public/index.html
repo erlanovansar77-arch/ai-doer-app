@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Doer</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>AI Doer</h1>
+      <p>ИИ-ассистент, который выполняет задачи через инструменты</p>
+      <span id="status">Готово</span>
+    </header>
+
+    <section id="chat" class="chat"></section>
+
+    <form id="chatForm" class="row">
+      <input id="chatInput" type="text" placeholder="Напиши задачу..." required />
+      <button type="submit">Отправить</button>
+    </form>
+
+    <section id="approval" class="approval hidden">
+      <h3>Требуется подтверждение</h3>
+      <pre id="approvalText"></pre>
+      <div class="row">
+        <button id="approveBtn" type="button">Подтвердить</button>
+        <button id="rejectBtn" type="button" class="ghost">Отмена</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

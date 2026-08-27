@@ -1,0 +1,81 @@
+﻿:root {
+  color-scheme: dark;
+  font-family: Inter, Arial, sans-serif;
+}
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #e2e8f0;
+}
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px;
+}
+header h1 {
+  margin: 0;
+}
+header p {
+  margin: 6px 0;
+  color: #94a3b8;
+}
+#status {
+  font-size: 13px;
+  color: #67e8f9;
+}
+.chat {
+  margin-top: 14px;
+  height: 60vh;
+  overflow-y: auto;
+  background: #030712;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 10px;
+}
+.msg {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 90%;
+  white-space: pre-wrap;
+}
+.user { background: #1d4ed8; margin-left: auto; }
+.assistant { background: #334155; }
+.system { background: #3f3f46; }
+.row { display: flex; gap: 8px; margin-top: 10px; }
+input {
+  flex: 1;
+  background: #0f172a;
+  color: #fff;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px;
+}
+button {
+  background: #10b981;
+  color: #032b1f;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+button.ghost {
+  background: #1f2937;
+  color: #e2e8f0;
+}
+.approval {
+  margin-top: 12px;
+  border: 1px solid #f59e0b;
+  border-radius: 10px;
+  background: #1c1917;
+  padding: 12px;
+}
+.hidden { display: none; }
+pre {
+  margin: 0;
+  background: #0f172a;
+  padding: 8px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
